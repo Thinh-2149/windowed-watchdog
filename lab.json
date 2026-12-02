@@ -1,0 +1,10 @@
+{
+  "slug": "windowed-watchdog",
+  "title": "Windowed Watchdog Timer",
+  "columns": [
+    "Clock",
+    "Elapsed",
+    "Fault code"
+  ],
+  "sampleCount": 8
+}
